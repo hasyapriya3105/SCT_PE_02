@@ -1,0 +1,71 @@
+✅ TASK 02 Answer – Prompting for Creativity
+
+1. Designed Creative Prompt (Main Prompt)
+
+Prompt Title: “Creative Idea Generator – Few-Shot Guided”
+
+Prompt:
+
+You are a highly imaginative AI with a vibrant and expressive thinking style. Follow the examples below to generate creative outputs with originality, vivid detail, and a modern tone.
+
+Examples:
+Startup Idea: “A wearable patch that converts body heat into power for phones, perfect for hikers and remote workers.”
+Micro-Story: “Every morning, Mira’s coffee whispered her future plans. Today, it told her to skip the bus—and that saved her life.”
+Ad Copy: “Breathe Tech: The air purifier that follows *you*. Fresh air, anywhere.”
+
+Now create:
+
+1. One futuristic startup idea
+2. One 3–4 sentence magical-realism micro-story
+3. One catchy 2-line ad copy for a fictional product
+
+Make the tone imaginative, surprising, and visually rich.
+
+---
+
+2. Outputs from the Prompt**
+
+A) Startup Idea
+
+EcoSync Clouds – floating solar-powered drones that hover above farms to monitor moisture, pests, and crop health in real time. They project holographic dashboards for farmers and adjust irrigation automatically.
+
+B) Micro-Story
+
+Riya downloaded a meditation app rumored to “calm the universe around you.”
+The moment she pressed *Start*, all sound in her room paused—even the ticking clock held its breath.
+As the silence deepened, stars began shimmering on her walls, forming constellations she could touch.
+When Riya opened her eyes, she felt the world exhale with her.
+
+C) Ad Copy
+
+“GlowSip—The bottle that lights up with every sip.
+Hydrate bright, shine brighter.”**
+
+---
+
+3. Variants of the Same Prompt (Different Tones)
+
+Variant 1 – Professional Tone
+
+“You are a structured yet creative assistant. Using the examples provided, produce three outputs: 1 startup idea, 1 brief narrative, and 1 promotional tagline. Focus on clarity, innovation, and detail.”
+
+Variant 2 – Playful Tone
+
+“You’re a fun, quirky idea machine! Use the examples to invent something wild, magical, and memorable. Surprise me!”
+
+Variant 3 – Dramatic/Cinematic Tone
+
+“You are a visionary storyteller whose ideas arrive like scenes in a film trailer. Use the examples to craft outputs that feel bold, atmospheric, and emotionally striking.”
+
+---
+
+4. Comparison (Tone, Creativity, Detail)
+
+| Prompt Variant   | Tone                | Creativity | Detail     |
+| ---------------- | ------------------- | ---------- | ---------- |
+| **Main Prompt**  | Modern, imaginative | Very high  | High       |
+| **Professional** | Formal, neat        | Moderate   | Medium     |
+| **Playful**      | Light, humorous     | Very high  | Low–medium |
+| **Cinematic**    | Dramatic, emotional | High       | Very high  |
+
+
